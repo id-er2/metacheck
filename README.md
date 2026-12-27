@@ -9,6 +9,9 @@ before you share it. Local only, files are only read.
 
 ## Use
 
+> **Windows:** type `python` where these examples say `python3`. The Python
+> installer puts `python` and `py` on PATH, not `python3`.
+
 ```console
 $ python3 metacheck.py holiday.jpg
 holiday.jpg [jpeg]
